@@ -103,7 +103,7 @@ body {
 #title-login {
     width: 100%;
     margin: 0 0 45px;
-    color: #111111;
+    color: #e8e8e5;
     font-size: 54px;
     line-height: 1;
 }
@@ -181,8 +181,8 @@ body {
 }
 
 #btn-login:disabled {
-    color: #8f879e;
-    background: rgba(65, 57, 88, 0.08);
+    color: #d4d6da;
+    background: transparent;
     border-color: #b8afc8;
     cursor: not-allowed;
     transform: none;
@@ -199,13 +199,13 @@ body {
     min-width: 190px;
     margin-top: 24px;
     padding: 16px 35px;
-    color: #a69bbb;
+    color: #e8e8e5 !important;
     font-family: "Bebas Neue", sans-serif;
     font-size: 34px;
     text-decoration: none;
     background: transparent;
-    border: 2px solid #655b7e;
-    border-radius: 10px;
+    border: 2px solid #292c33;
+    border-radius: 4px;
     cursor: pointer;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
     transition: 0.2s ease;
@@ -447,15 +447,15 @@ a:active {
     min-width: 190px;
     margin-top: 24px;
     padding: 16px 35px;
-    color: #b8afc8;
+    color: #f2f0f5;
     font-family: "Bebas Neue", sans-serif;
     font-size: 34px;
     text-decoration: none;
     background: transparent;
-    border: 2px solid #655b7e;
-    border-radius: 10px;
+    border: 1px solid #292c33;
+    border-radius: 4px;
     cursor: pointer;
-    box-shadow: 0 4px 12px rgba(216, 14, 14, 0.15);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
     transition: 0.2s ease;
 }
 
@@ -474,7 +474,7 @@ a:active {
 .enviar-validacao:hover {
     color: #f2f0f5;
     background: rgba(92, 81, 112, 0.16);
-    border-color: #887c9d;
+    border-color: #5b5566;
     transform: translateY(-2px);
 }
 
@@ -703,11 +703,11 @@ tr:hover {
     min-height: 250px;
     padding: 35px;
     text-align: center;
-    background: rgba(255, 255, 255, 0.055);
+    background: transparent;
     backdrop-filter: blur(15px);
     -webkit-backdrop-filter: blur(15px);
     border: 1px solid rgba(210, 204, 220, 0.16);
-    border-radius: 18px;
+    border-radius: 4px;
     box-shadow:
         0 8px 32px rgba(0, 0, 0, 0.25),
         inset 0 1px 1px rgba(255, 255, 255, 0.1);
@@ -719,7 +719,7 @@ tr:hover {
     color: #eeeeef;
     background: rgba(27, 24, 39, 0.65);
     border: 1px solid #393441;
-    border-radius: 10px;
+    border-radius: 4px;
     outline: none;
     box-shadow:
         0 8px 32px rgba(0, 0, 0, 0.25),
@@ -727,7 +727,7 @@ tr:hover {
 }
 
 .input-validacao #password:focus {
-    border-color: #706681;
+    border-color: #7a718a;
     box-shadow: 0 0 10px rgba(72, 62, 95, 0.28);
 }
 
@@ -742,7 +742,7 @@ tr:hover {
     display: block;
     width: fit-content;
     margin: 15px auto 0;
-    color: #9e94ae;
+    color: #f38b7e;
     font-size: 16px;
     font-weight: 600;
     text-decoration: none;
@@ -782,7 +782,7 @@ tr:hover {
     padding: 17px 21px;
     background: #fafaf7;
     border: 1px solid #d9d9d3;
-    border-radius: 15px;
+    border-radius: 8px;
     cursor: pointer;
     box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
     transition:
@@ -837,11 +837,11 @@ tr:hover {
 }
 
 #area-exclusao .btn-excluir {
-    width: 46px;
+    width: fit-content;
     height: 46px;
     margin-top: -65px;
     border: 1px solid #d9d9d3;
-    border-radius: 11px;
+    border-radius: 6px;
     background: #fafaf7;
     cursor: pointer;
     font-size: 16px;
@@ -851,11 +851,10 @@ tr:hover {
 }
 
 #area-exclusao .btn-excluir {
-    flex-shrink: 0;
     white-space: nowrap;
     display: inline-flex;
     align-items: center;
-    justify-content: center;
+    justify-content: var(--ms-content);
     gap: 4px;
 }
 
@@ -885,13 +884,13 @@ tr:hover {
 #btn-voltar-exclusao {
     min-width: 120px;
     padding: 10px 18px;
-    color: #555750;
+    color: #555750 !important;
     font-family: "Red Hat Display", sans-serif;
     font-size: 15px;
     font-weight: 600;
     background: #fafaf7;
     border: 1px solid #d1d1cb;
-    border-radius: 9px;
+    border-radius: 6px;
     cursor: pointer;
     transition:
         background 0.15s ease,
@@ -2060,7 +2059,7 @@ body.landing {
 
 .btn-landing-primary,
 .btn-landing-secondary {
-    display: inline-flex;
+    display: flex;
     align-items: center;
     justify-content: center;
     gap: 18px;
@@ -2992,7 +2991,7 @@ body.ms-page {
 }
 .ms-primary-btn {
     background: var(--ms-accent);
-    color: #695b8dde !important;
+    color: #6e727a !important;
 }
 .ms-primary-btn:hover {
     background: #a2badc;
@@ -3421,6 +3420,19 @@ body.ms-page {
     min-height: 650px;
     padding: 75px 55px 48px 0;
     border-right: 1px solid var(--ms-line);
+}
+
+.ms-auth-aside .ms-img {
+    margin-top: 5px;
+    width: 100%;
+    height: auto;
+    user-select: none;
+    border: 1px solid #292c33;
+    border-radius: 4px;
+}
+
+.ms-auth-aside #ms-img-sign {
+    margin-bottom: 100px;
 }
 .ms-auth-statement {
     margin: 50px 0 auto;
