@@ -137,10 +137,9 @@ def ratelimit_handler(e):
     }), 429
 
 
-@app.route("/", methods=["GET", "POST"])
+@app.route("/")
 def landPage():
-    if request.method == "GET":   
-        return render_template("landing.html")
+    return render_template("landing.html")
 
 @app.route("/login", methods=["GET", "POST"])
 @limiter.limit("5 per minute", methods=["POST"], override_defaults=True, deduct_when=lambda response: response.status_code == 401)

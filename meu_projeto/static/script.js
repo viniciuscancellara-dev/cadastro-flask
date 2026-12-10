@@ -1,7 +1,4 @@
 document.addEventListener('DOMContentLoaded', () => {
-    //so executa dps q o html inteiro carregar
-
-    // Precisam bater com as regex do lado do Python app.py
     const EMAIL_REGEX = /^[\w.-]+@[\w.-]+\.\w+$/
     const SENHA_REGEX =
         /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[\-_@!#$%^&*()=+])[A-Za-z\d\-_@!#$%^&*()=+]{8,}$/
@@ -257,20 +254,16 @@ document.addEventListener('DOMContentLoaded', () => {
         containerExcluir.style.display = 'block'
     }
 
+    const idSelecionado = selectExcluir ? selectExcluir.value : ''
+
     if (selectExcluir && formExcluir) {
         formExcluir.addEventListener('submit', (event) => {
             if (!idSelecionado) return
-
-            const idSelecionado = selectExcluir.value
         })
     }
 
     if (botaoCancelarExcluir && formExcluir) {
         botaoCancelarExcluir.addEventListener('click', (event) => {
-            console.log('clicou')
-            console.log(formExcluir)
-            console.log(containerExcluir)
-            console.log(containerValidacao)
             formExcluir.reset()
             containerExcluir.style.display = 'none'
             containerValidacao.style.display = 'block'
